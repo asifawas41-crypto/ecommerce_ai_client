@@ -2,22 +2,6 @@ import React from "react";
 
 function Landing({ goToCart, goToCategories, goToShop, goToPayment }) {
 
-  const products = [
-    { id: 1, name: 'Wireless Headphones', price: 99.99, image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { id: 2, name: 'Smart Watch', price: 199.99, image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { id: 3, name: 'Laptop', price: 799.99, image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { id: 4, name: 'Sneakers', price: 129.99, image: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
-  ];
-
-  const categories = [
-    { name: 'Electronics', image: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { name: 'Fashion', image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { name: 'Shoes', image: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { name: 'Accessories', image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { name: 'Home Decor', image: 'https://images.unsplash.com/photo-1505691723518-36a6bc3d4e1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-    { name: 'Beauty', image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
-  ];
-
   const styles = {
     navbar: {
       display: 'flex',
